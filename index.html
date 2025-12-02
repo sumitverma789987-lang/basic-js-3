@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidebar</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body class="bg-gray-100 relative min-h-screen flex items-center justify-center ">
+    <div class=" text-center">
+        <h3 class="text-4xl font-normal text-[#808080]">
+            Sidebar
+        </h3>
+        <button id="openbtn"
+            class="h-[45px]  mt-6 w-44 p-1 bg-[linear-gradient(97.42deg,_#128DFF_-4.95%,_#1444EF_109.04%)] rounded-sm text-white font-semibold text-[16px]  ">
+            Open Sidebar
+        </button>
+    </div>
+    <div id="sidebar"
+        class=" p-2 absolute -translate-x-full transition-transform duration-300 rounded-r-2xl top-0 left-0 w-64 h-full shadow-[9px_4px_26px_0px_#0000000F] ">
+        <div class="flex  items-center content-between">
+            <h4 class="font-semibold ml-2.5 text-[16px] "> Sidebar</h4>
+            <button id="closebtn" class=" pl-36 pt-1.5 pb-15  "><svg width="12" height="12" viewBox="0 0 12 12" fill="none"
+                    xmlns="http://www.w3.org/2000/svg">
+                    <path
+                        d="M11.3136 9.89952L7.07095 5.65688L11.3136 1.41424L9.89938 2.58684e-05L5.65674 4.24267L1.4141 2.58684e-05L-0.000115871 1.41424L4.24252 5.65688L-0.000115871 9.89952L1.4141 11.3137L5.65674 7.07109L9.89938 11.3137L11.3136 9.89952Z"
+                        fill="#808080" />
+                </svg>
+            </button>
+
+        </div>
+        <div class="flex-col items-center content-center p-2 space-y-1.5">
+            <button
+                class="h-[45px]  w-56 border border-[#128DFF] text-[16px] text-[#128DFF] font-semibold rounded-[4px]  hover:bg-[linear-gradient(97.42deg,_#128DFF_-4.95%,_#1444EF_109.04%)] hover:text-white">
+                Link 1</button>
+            <button
+                class="h-[45px]  w-56 border border-[#128DFF] text-[16px] text-[#128DFF] font-semibold rounded-[4px]  hover:bg-[linear-gradient(97.42deg,_#128DFF_-4.95%,_#1444EF_109.04%)] hover:text-white">
+                Link 2</button>
+            <button
+                class="h-[45px]  w-56 border border-[#128DFF] text-[16px] text-[#128DFF] font-semibold rounded-[4px]  hover:bg-[linear-gradient(97.42deg,_#128DFF_-4.95%,_#1444EF_109.04%)] hover:text-white">
+                Link 3</button>
+            <button
+                class="h-[45px]  w-56 border border-[#128DFF] text-[16px] text-[#128DFF] font-semibold rounded-[4px]  hover:bg-[linear-gradient(97.42deg,_#128DFF_-4.95%,_#1444EF_109.04%)] hover:text-white">
+                Link 4</button>
+            <button
+                class="h-[45px]  w-56 border border-[#128DFF] text-[16px] text-[#128DFF] font-semibold rounded-[4px]  hover:bg-[linear-gradient(97.42deg,_#128DFF_-4.95%,_#1444EF_109.04%)] hover:text-white">
+                Link 5</button>
+
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
